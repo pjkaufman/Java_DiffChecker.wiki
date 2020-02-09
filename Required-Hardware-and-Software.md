@@ -4,4 +4,4 @@
 
 ## Software Dependencies
 
-The software dependencies are listed [here](https://github.com/pjkaufman/Java_DiffChecker#dependencies). 
+The software dependencies are listed in [the dependencies section of the README](https://github.com/pjkaufman/Java_DiffChecker#dependencies). 
