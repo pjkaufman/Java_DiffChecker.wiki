@@ -8,11 +8,16 @@ The table below shows information about the Test Plan and what the result of eac
 * NoSQL Tests
   * [Couchbase Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#couchbase)
   * [MongoDB Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#mongodb)
-* [FileHandler Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#filehandler-tests)
+* General Tests
+  * [FileHandler Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#filehandler-tests)
  
 ## SQL Tests
 
+These tests are meant to make sure that each SQL database implementation is compared correctly.
+
 ### MySQL
+
+[Return to Table of Contents](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#table-of-contents)
 
 | ID | Priority | Requirements | Type | Test Instructions | Expected Result | Actual Result |
 | -- | -------- | ------------ | ---- | ----------------- | --------------- | ------------- |
@@ -30,6 +35,8 @@ The table below shows information about the Test Plan and what the result of eac
 
 ### SQLite
 
+[Return to Table of Contents](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#table-of-contents)
+
 | ID | Priority | Requirements | Type | Test Instructions | Expected Result | Actual Result |
 | -- | -------- | ------------ | ---- | ----------------- | --------------- | ------------- |
 | 27 | A | The SQLiteTable constructor and getters | SQLite Table Test | The SQLiteTable object should have a name and create statement passed in which are then the same as what is returned by the getters | Passed | Passed
@@ -43,6 +50,10 @@ The table below shows information about the Test Plan and what the result of eac
 | 35 | A | The SQLiteTable special table recreation | SQLite Table Test | The SQLiteTable object should be able to determine when a table needs to be recreated under special conditions | Passed | Passed |
 
 ### Common
+
+[Return to Table of Contents](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#table-of-contents)
+
+These tests are tests that are common to all SQL database implementations currently supported by the Java_DiffChecker.
 
 | ID | Priority | Requirements | Type | Test Instructions | Expected Result | Actual Result |
 | -- | -------- | ------------ | ---- | ----------------- | --------------- | ------------- |
@@ -60,7 +71,11 @@ The table below shows information about the Test Plan and what the result of eac
 
 ## NoSQL Tests
 
+These tests are meant to test the functionality of the database comparison for NoSQL database implementations that the Java_DiffChecker supports.
+
 ### Couchbase 
+
+[Return to Table of Contents](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#table-of-contents)
 
 | ID | Priority | Requirements | Type | Test Instructions | Expected Result | Actual Result |
 | -- | -------- | ------------ | ---- | ----------------- | --------------- | ------------- |
@@ -71,6 +86,8 @@ The table below shows information about the Test Plan and what the result of eac
 
 ### MongoDB
 
+[Return to Table of Contents](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#table-of-contents)
+
 | ID | Priority | Requirements | Type | Test Instructions | Expected Result | Actual Result |
 | -- | -------- | ------------ | ---- | ----------------- | --------------- | ------------- |
 | 43 | A | The Collection constructor and getters | Collection Test | The Collection object should have a name, set of indices, size and capped flag passed in which are then the same as what is returned by the getters | Passed | Passed |
@@ -80,7 +97,13 @@ The table below shows information about the Test Plan and what the result of eac
 | 47 | A | The MongoDB collection removal | MongoDB Test | The MongoDB object should be able to determine when a collection needs to be removed | Passed | Passed |
 | 48 | A | The MongoDB collection modification | MongoDB Test | The MongoDB object should be able to determine when a collection needs to be modified | Passed | Passed |
 
-## FileHandler Tests
+## General Tests
+
+These tests are tests that apply to the application itself rather than the functionality of any one database implementation that will be compared.
+
+### FileHandler Tests
+
+[Return to Table of Contents](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#table-of-contents)
 
 | ID | Priority | Requirements | Type | Test Instructions | Expected Result | Actual Result |
 | -- | -------- | ------------ | ---- | ----------------- | --------------- | ------------- |
