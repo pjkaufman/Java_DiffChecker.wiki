@@ -2,13 +2,13 @@ The table below shows information about the Test Plan and what the result of eac
 
 ## Table of Contents
 * SQL Tests
-  * MySQL Tests
-  * SQLite Tests
-  * Common Tests
+  * [MySQL Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#mysql)
+  * [SQLite Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#sqlite)
+  * [Common Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#common)
 * NoSQL Tests
-  * Couchbase Tests
-  * MongoDB Tests
-* FileHandler Tests
+  * [Couchbase Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#couchbase)
+  * [MongoDB Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#mongodb)
+* [FileHandler Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#filehandler-tests)
  
 ## SQL Tests
 
@@ -42,7 +42,7 @@ The table below shows information about the Test Plan and what the result of eac
 | 34 | A | The SQLiteTable table recreation | SQLite Table Test | The SQLiteTable object should be able to determine when a table needs to be recreated | Passed | Passed |
 | 35 | A | The SQLiteTable special table recreation | SQLite Table Test | The SQLiteTable object should be able to determine when a table needs to be recreated under special conditions | Passed | Passed |
 
-### Common Tests
+### Common
 
 | ID | Priority | Requirements | Type | Test Instructions | Expected Result | Actual Result |
 | -- | -------- | ------------ | ---- | ----------------- | --------------- | ------------- |
@@ -60,7 +60,7 @@ The table below shows information about the Test Plan and what the result of eac
 
 ## NoSQL Tests
 
-### Couchbase Tests
+### Couchbase 
 
 | ID | Priority | Requirements | Type | Test Instructions | Expected Result | Actual Result |
 | -- | -------- | ------------ | ---- | ----------------- | --------------- | ------------- |
@@ -69,7 +69,7 @@ The table below shows information about the Test Plan and what the result of eac
 | 3 | A | The Couchabse document and index comparison | Bucket Test | A complex comparison of two buckets with both indexes and documents | Passed | Passed |
 | 4 | A | The Couchbase index modification comparison | Bucket Test | A comparison that checks to make sure that when both buckets have the same index but a different definition for that index the index is modified to be the same | Passed | Passed |
 
-### MongoDB Tests
+### MongoDB
 
 | ID | Priority | Requirements | Type | Test Instructions | Expected Result | Actual Result |
 | -- | -------- | ------------ | ---- | ----------------- | --------------- | ------------- |
