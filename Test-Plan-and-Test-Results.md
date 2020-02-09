@@ -1,5 +1,3 @@
-The table below shows information about the Test Plan and what the result of each test is (Failed, Passed, or Blocked).
-
 ## Table of Contents
 * SQL Tests
   * [MySQL Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#mysql)
@@ -10,6 +8,8 @@ The table below shows information about the Test Plan and what the result of eac
   * [MongoDB Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#mongodb)
 * General Tests
   * [FileHandler Tests](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results#filehandler-tests)
+
+**_Note: The tables below shows information about the Test Plan and what the result of each test is (Failed, Passed, or Blocked)._**
  
 ## SQL Tests
 
