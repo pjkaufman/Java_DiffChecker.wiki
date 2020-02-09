@@ -2,11 +2,10 @@ The Java_DiffChecker is an example of a project that can be created by just abou
 
 Table of Contents:
 1. Statement of purpose
-1. Research/Background
-1. Hardware/Software required for project
-1. Final project screen shots/ explanation
-1. Test Plan
-1. Test Results
-1. Challenges overcome
-1. Future enhancements
-1. Final defense ppt
+2. Research/Background
+3. Hardware/Software required for project
+4. [Final project screen shots/ explanation](https://github.com/pjkaufman/Java_DiffChecker#database-difference-checker---database-updater---)
+5. [Test Plan/Test Results](https://github.com/pjkaufman/Java_DiffChecker/wiki/Test-Plan-and-Test-Results)
+6. Challenges overcome
+7. Future enhancements
+8. Final defense Power Point
