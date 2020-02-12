@@ -1,1 +1,2 @@
-This is the statement of purpose.
+Many companies have a live and development database where the development database is modified when new features are made.
+When the development database is updated, the live database should reflect the development one, so that the application works the same as it does in development when the changes are made live. This application is meant to take the place of a process of enumerating database changes and then recreating this changes in the live database.
